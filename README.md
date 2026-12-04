@@ -1,4 +1,4 @@
-# FIT5149 Assessment 2 — Sleep Stage Classification
+Sleep Stage Classification using EEG Features 
 
 Current project lives at the root. Earlier iterations are under `archive/`.
 
