@@ -1,0 +1,11 @@
+FIT5149 S2 2026 Assessment 2 - Generative AI use (DRAFT: check, complete and sign off before submitting)
+
+Tool / model: Claude (Anthropic), claude.ai chat
+Parts used for: Part I and Part II. Drafted the sleepcrf Python package, the code cells and the markdown skeleton of the notebook, decisions.md and requirements.txt.
+Files generated or edited: sleepcrf/__init__.py, io.py, cleaning.py, validation.py, features.py, models.py, crf.py, evaluation.py, overview.py, network.py, plots.py, submission.py; FIT5149_Ass2_Notebook.ipynb; decisions.md; requirements.txt; ai_use.txt.
+
+Tool / model: [ADD: Cursor and its model, if used for the EDA notebook or earlier cleaning/modelling code]
+Parts used for: [ADD]
+Files generated or edited: [ADD, e.g. EDA.ipynb]
+
+Chat history attached: [ADD file name]

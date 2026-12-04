@@ -1,0 +1,17 @@
+# University-provided data — not redistributable (see data/README.md)
+data/*
+!data/README.md
+
+# Local predictions / Kaggle upload
+submission.csv
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db

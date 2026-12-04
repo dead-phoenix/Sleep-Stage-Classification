@@ -1,0 +1,9 @@
+numpy
+pandas>=2.0
+scipy
+scikit-learn>=1.6
+sklearn-crfsuite==0.5.0
+pgmpy>=1.0
+matplotlib
+joblib
+jupyter
