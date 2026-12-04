@@ -1,4 +1,4 @@
-# FIT5149 Assessment 2 — Sleep Stage Classification
+Sleep Stage Classification using EEG Features 
 
 Classify each 30-second EEG epoch into one of five sleep stages (`W`, `N1`, `N2`, `N3`, `REM`) for held-out subjects, then use the decoded nights in a small Bayesian network for a triage scenario.
 
